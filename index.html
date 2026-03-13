@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-Enabled Digital Twin for Crack Evolution in Concrete Beams</title>
+  <meta
+    name="description"
+    content="Final year research project page for AI-Enabled Digital Twin for Crack Evolution in Concrete Beams."
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true">
+    <span class="scroll-progress-bar"></span>
+  </div>
+
+  <div class="site-shell">
+    <header class="hero" id="top">
+      <nav class="topbar" aria-label="Primary">
+        <a class="brand" href="#top">Group 14 / FYP E20</a>
+        <div class="nav-links">
+          <a href="#overview">Overview</a>
+          <a href="#summary">Summary</a>
+          <a href="#methodology">Methodology</a>
+          <a href="#visualization">Visualization</a>
+          <a href="#results">Results</a>
+          <a href="#impact">Impact</a>
+          <a href="#team">Team</a>
+          <a href="#resources">Resources</a>
+        </div>
+      </nav>
+
+      <div class="hero-grid">
+        <div class="hero-copy reveal delay-0">
+          <p class="eyebrow">Final Year Research Project</p>
+          <h1>AI-Enabled Digital Twin for Crack Evolution in Concrete Beams</h1>
+          <p class="lead">
+            A research-driven digital twin that combines physics-informed AI, structural response
+            visualization, and crack localization to support safer and faster monitoring of
+            reinforced concrete beams.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              class="button button-primary"
+              href="https://github.com/cepdnaclk/e20-4yp-AI-Enabled-Digital-Twin-for-Crack-Evolution-in-Concrete-Beams-.git"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub Repository
+            </a>
+            <a class="button button-secondary" href="#summary">Read Project Summary</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal delay-1">
+          <div class="panel-kicker">Prototype View</div>
+          <img
+            src="assets/results-demo-1.jpg"
+            alt="Unity prototype interface showing the crack visualization scene and damage controls"
+          >
+          <div class="panel-notes">
+            <div>
+              <span class="note-label">Focus</span>
+              <p>Real-time structural response visualization in a Unity 3D environment.</p>
+            </div>
+            <div>
+              <span class="note-label">Core Idea</span>
+              <p>Replace slow simulation-only workflows with a faster AI-assisted monitoring loop.</p>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section class="section stats-section" id="project-highlights">
+        <div class="section-heading reveal delay-0">
+          <p class="eyebrow">Quick Highlights</p>
+          <h2>Project metrics and core themes</h2>
+        </div>
+
+        <div class="stats-shell reveal delay-1">
+          <ul class="hero-metrics" aria-label="Project highlights">
+            <li>
+              <strong>100</strong>
+              <span>beam sections segmented inside Unity for spatial evaluation</span>
+            </li>
+            <li>
+              <strong>0.21</strong>
+              <span>damage-index threshold used to identify crack locations</span>
+            </li>
+            <li>
+              <strong>Abaqus</strong>
+              <span>used as the validation reference for the digital twin outputs</span>
+            </li>
+          </ul>
+
+          <div class="hero-ribbon">
+            <span>Physics-Informed Neural Network</span>
+            <span>Unity 3D Digital Twin</span>
+            <span>Damage Index Crack Detection</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="overview">
+        <div class="section-heading reveal delay-0">
+          <p class="eyebrow">Project Snapshot</p>
+          <!--<h2>Research context and submission details</h2>-->
+        </div>
+
+        <div class="snapshot-grid">
+          <article class="info-card info-card-academic reveal delay-0">
+            <div class="info-top">
+              <span class="info-orb">U</span>
+              <span class="info-mini">Academic Home</span>
+            </div>
+            <h3>Institution</h3>
+            <p>Department of Computer Engineering</p>
+            <p>Faculty of Engineering</p>
+            <p>University of Peradeniya</p>
+          </article>
+
+          <article class="info-card info-card-team reveal delay-1">
+            <div class="info-top">
+              <span class="info-orb">G14</span>
+              <span class="info-mini">Research Group</span>
+            </div>
+            <h3>Project Team</h3>
+            <p>E/20/016 - Amarakeerthi H.K.K.G.</p>
+            <p>E/20/231 - Madhura T.W.K.J.</p>
+            <p>E/20/404 - Ukwaththa U.A.N.T.</p>
+          </article>
+
+          <article class="info-card info-card-supervision reveal delay-2">
+            <div class="info-top">
+              <span class="info-orb">2</span>
+              <span class="info-mini">Academic Guidance</span>
+            </div>
+            <h3>Supervisors</h3>
+            <p>Dr. J.A.S.C. Jayasinghe</p>
+            <p>Dr. Upul Jayasinghe</p>
+          </article>
+
+          <article class="info-card info-card-research reveal delay-3">
+            <div class="info-top">
+              <span class="info-orb">R</span>
+              <span class="info-mini">Source Context</span>
+            </div>
+            <h3>Research Basis</h3>
+            <p>Primary content synthesized from the final presentation and the project prototype.</p>
+            <p>
+              Broader framing informed by the literature review titled
+              <em>A Comprehensive Review of AI-Enabled Digital Twins for Crack Evaluation in Concrete Structures</em>.
+            </p>
+          </article>
+        </div>
+
+        <div class="story-grid">
+          <article class="story-card reveal delay-0">
+            <span class="story-label">Problem</span>
+            <h3>Manual inspection is reactive and simulation is slow</h3>
+            <p>
+              Traditional beam crack evaluation depends on periodic inspections and expensive
+              physics-based analysis workflows, which limits real-time interpretation and delays
+              timely maintenance decisions.
+            </p>
+          </article>
+
+          <article class="story-card reveal delay-1">
+            <span class="story-label">Approach</span>
+            <h3>Use a digital twin with physics-aware AI inference</h3>
+            <p>
+              The project combines structural parameters, physics-informed learning, and a Unity 3D
+              twin so the beam response can be predicted and inspected visually in a more responsive
+              way.
+            </p>
+          </article>
+
+          <article class="story-card reveal delay-2">
+            <span class="story-label">Outcome</span>
+            <h3>Visual crack detection and a foundation for prediction</h3>
+            <p>
+              The result is a practical prototype that localizes potential crack zones, visualizes
+              stress and damage fields, and sets up the next step toward future crack evolution
+              forecasting.
+            </p>
+          </article>
+        </div>
+
+      </section>
+
+      <section class="section" id="project-views">
+        <div class="section-heading reveal delay-0">
+          <p class="eyebrow">Project Views</p>
+          <h2>Prototype scene, response view, and validation</h2>
+        </div>
+
+        <div class="glance-gallery">
+          <article class="glance-card reveal delay-0">
+            <a
+              class="glance-media"
+              href="assets/results-demo-1.jpg"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Open full-size prototype scene image"
+            >
+              <img
+                src="assets/results-demo-1.jpg"
+                alt="Main prototype scene from the live Unity environment"
+              >
+            </a>
+            <div class="glance-copy">
+              <span class="glance-tag">Prototype Scene</span>
+              <h3>Main Unity visualization</h3>
+              <p>Shows the live project environment where the digital twin outputs are inspected.</p>
+              <span class="glance-hint">Click image to view full size</span>
+            </div>
+          </article>
+
+          <article class="glance-card reveal delay-1">
+            <a
+              class="glance-media"
+              href="assets/load-heatmap.png"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Open full-size heat response image"
+            >
+              <img
+                src="assets/load-heatmap.png"
+                alt="Heat map generated by the Unity digital twin"
+              >
+            </a>
+            <div class="glance-copy">
+              <span class="glance-tag">Heat Response</span>
+              <h3>Visual stress behavior</h3>
+              <p>Highlights how the beam reacts under center loading inside the digital twin.</p>
+              <span class="glance-hint">Click image to view full size</span>
+            </div>
+          </article>
+
+          <article class="glance-card reveal delay-2">
+            <a
+              class="glance-media"
+              href="assets/digital-twin-evaluation.png"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Open full-size Abaqus validation image"
+            >
+              <img
+                src="assets/digital-twin-evaluation.png"
+                alt="Abaqus model used to validate the project outputs"
+              >
+            </a>
+            <div class="glance-copy">
+              <span class="glance-tag">Validation</span>
+              <h3>Abaqus engineering check</h3>
+              <p>Compares the visualization workflow against a trusted structural simulation baseline.</p>
+              <span class="glance-hint">Click image to view full size</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="summary">
+        <div class="section-heading reveal delay-0">
+          <p class="eyebrow">Project Summary</p>
+          <!--<h2>Original summary written for publication and evaluation</h2>-->
+        </div>
+
+        <div class="summary-layout">
+          <div class="summary-copy reveal delay-1">
+            <p>
+              Crack formation and propagation in concrete members remain major concerns in structural
+              health monitoring because conventional inspection is periodic, manual, and mostly
+              reactive. In practice, engineers often identify visible damage only after cracks have
+              already developed to a worrying level, while the internal stress state and the likely
+              direction of future deterioration remain difficult to interpret in real time. This
+              project addresses that gap by developing an AI-enabled digital twin for crack evolution
+              in concrete beams. The main goal is to build a computationally efficient monitoring
+              environment that preserves physical relevance while reducing the latency associated
+              with traditional high-cost simulations. Instead of relying on manual observation alone
+              or on purely data-driven prediction, the work combines a physics-informed neural
+              network with an interactive Unity 3D visualization environment so that structural
+              response can be inspected in a way that is both faster and easier to understand.
+            </p>
+            <p>
+              The proposed workflow is organized into connected layers. At the physical layer, the
+              concrete beam is observed through sensors and camera inputs. At the perception and
+              data layer, captured frames and structural parameters are preprocessed, crack-related
+              features are extracted, and the data are packaged for downstream inference. The
+              digital twin then evaluates a PINN model using key inputs such as spatial coordinates,
+              applied load magnitude, global deflection, concrete compressive strength, and steel
+              yield strength. The model produces stress, strain, and a damage index, which are then
+              mapped back into the Unity environment. In the current workflow, the beam model is
+              segmented into 100 sections, three representative locations are evaluated, and the
+              predicted response is distributed visually as a heat map. Regions whose damage index
+              exceeds the threshold value of 0.21 are marked as probable crack locations, enabling
+              intuitive inspection and quicker interpretation by the user.
+            </p>
+            <p>
+              Experimental evaluation focuses on comparing the digital twin output against Abaqus
+              finite element simulations so that the visual and analytical behaviour of the system
+              can be checked against a trusted engineering baseline. The project demonstrates that a
+              physics-guided AI pipeline can support visual crack monitoring while remaining more
+              responsive than a simulation-only loop. It also shows the practical value of linking
+              AI inference with a digital twin interface for structural health monitoring education,
+              analysis, and future field deployment. At the same time, the team identified several
+              important limitations: future crack propagation prediction is not yet integrated into
+              the deployed twin, the trained LSTM module is still disconnected from the Unity
+              environment, and automatic crack width and crack length measurement are not yet
+              implemented. Even with those limitations, the project reaches a meaningful conclusion:
+              it establishes a credible foundation for real-time AI-assisted damage visualization in
+              concrete structures and creates a strong path toward future predictive monitoring,
+              richer datasets, and a more complete digital twin for civil infrastructure.
+            </p>
+          </div>
+
+          <aside class="summary-aside reveal delay-2">
+            <div class="callout">
+              <span class="callout-label">Conclusion</span>
+              <p>
+                The current system already supports crack visualization and detection, and it
+                provides a practical base for integrating future crack propagation models into a
+                richer structural digital twin.
+              </p>
+            </div>
+
+            <div class="callout">
+              <span class="callout-label">Why it matters</span>
+              <p>
+                Faster, physics-aware monitoring can help bridge the gap between expensive offline
+                simulation and responsive structural decision support.
+              </p>
+            </div>
+
+            <article class="summary-visual-card">
+              <img
+                src="assets/results-demo-1.jpg"
+                alt="Main Unity visualization scene from the project"
+              >
+              <div class="summary-visual-copy">
+                <h3>Research in motion</h3>
+                <p>
+                  The project combines analytical modeling with a digital twin interface that helps
+                  users inspect the structural state visually instead of reading disconnected values.
+                </p>
+                <div class="summary-badges">
+                  <span>AI-assisted</span>
+                  <span>Physics-aware</span>
+                  <span>Visual twin</span>
+                </div>
+              </div>
+            </article>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="highlights">
+        <div class="section-heading reveal delay-0">
+          <p class="eyebrow">Key Highlights</p>
+          <h2>What makes this project stand out</h2>
+        </div>
+
+        <div class="highlight-grid">
+          <article class="highlight-card reveal delay-0">
+            <span class="highlight-number">01</span>
+            <h3>Research-led architecture</h3>
+            <p>
+              The solution is not just a visualization demo. It is built around a structured flow
+              from sensing and data handling to AI inference and digital twin feedback.
+            </p>
+          </article>
+
+          <article class="highlight-card reveal delay-1">
+            <span class="highlight-number">02</span>
+            <h3>Physics-aware prediction path</h3>
+            <p>
+              The PINN-centered workflow keeps material and loading parameters inside the inference
+              loop, making the outputs easier to interpret than a purely black-box pipeline.
+            </p>
+          </article>
+
+          <article class="highlight-card reveal delay-2">
+            <span class="highlight-number">03</span>
+            <h3>Strong visual communication</h3>
+            <p>
+              Heat maps, beam segmentation, crack-zone highlighting, and validation imagery make the
+              research understandable to both technical and non-technical viewers.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="methodology">
+        <div class="section-heading reveal delay-0">
+          <p class="eyebrow">Methodology</p>
+          <h2>From sensing and preprocessing to digital twin visualization</h2>
+        </div>
+
+        <div class="method-grid">
+          <article class="visual-card visual-card-wide reveal delay-0">
+            <img
+              src="assets/methodology-overview.png"
+              alt="Methodology overview showing the physical layer, perception and data layer, and visualization layer"
+            >
+            <div class="card-copy">
+              <h3>Three-layer workflow</h3>
+              <p>
+                The system connects physical sensing, crack-feature extraction, server-side data
+                handling, and Unity-based visualization into one monitoring pipeline.
+              </p>
+            </div>
+          </article>
+
+          <article class="text-card reveal delay-1">
+            <h3>Research Objectives</h3>
+            <ul>
+              <li>Reduce the latency bottleneck of traditional crack-propagation simulations.</li>
+              <li>Preserve physical meaning through a physics-informed AI engine.</li>
+              <li>Visualize structural response in an interpretable digital twin interface.</li>
+              <li>Support future prediction and monitoring-oriented workflows.</li>
+            </ul>
+          </article>
+
+          <article class="visual-card reveal delay-2">
+            <img
+              src="assets/pinn-model.png"
+              alt="PINN model diagram showing structural inputs sent through a WebSocket to predict stress, strain, and damage index"
+            >
+            <div class="card-copy">
+              <h3>PINN Inference Path</h3>
+              <p>
+                Model inputs include coordinates, load magnitude, global deflection, and material
+                parameters; outputs include stress, strain, and damage index.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="pipeline-grid">
+          <article class="pipeline-card reveal delay-0">
+            <span class="pipeline-step">Step 1</span>
+            <h3>Capture and preprocess</h3>
+            <p>
+              Sensor signals and image frames are prepared for analysis through feature extraction,
+              normalization, and data packaging.
+            </p>
+          </article>
+
+          <article class="pipeline-card reveal delay-1">
+            <span class="pipeline-step">Step 2</span>
+            <h3>Run model inference</h3>
+            <p>
+              The PINN evaluates load, material, and positional inputs to estimate stress, strain,
+              and damage indicators at representative beam locations.
+            </p>
+          </article>
+
+          <article class="pipeline-card reveal delay-2">
+            <span class="pipeline-step">Step 3</span>
+            <h3>Render the digital twin</h3>
+            <p>
+              The structural response is mapped into Unity 3D as a heat field and crack-sensitive
+              visualization, allowing easier inspection and interpretation.
+            </p>
+          </article>
+
+          <article class="pipeline-card reveal delay-3">
+            <span class="pipeline-step">Step 4</span>
+            <h3>Validate against engineering simulation</h3>
+            <p>
+              Abaqus outputs provide the engineering reference used to evaluate how closely the
+              digital twin reflects the expected structural behaviour.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="scene-setup">
+        <div class="section-heading reveal delay-0">
+          <p class="eyebrow">Scene Setup</p>
+          <h2>Unity scene initialization in its own section</h2>
+        </div>
+
+        <article class="visual-card scene-card reveal delay-1">
+          <img
+            src="assets/unity-initialization.png"
+            alt="Unity initialization diagram showing the beam divided into sections and evaluated at three representative locations"
+          >
+          <div class="card-copy">
+            <h3>Unity Scene Setup</h3>
+            <p>
+              The beam model is divided into 100 sections and sampled at three representative
+              positions before the predicted field is distributed visually.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" id="visualization">
+        <div class="section-heading reveal delay-0">
+          <p class="eyebrow">Project Visualization</p>
+          <h2>Interactive prototype demonstration</h2>
+        </div>
+
+        <div class="visualization-showcase">
+          <article class="video-card reveal delay-0">
+            <div class="video-frame">
+              <video
+                controls
+                preload="metadata"
+                poster="assets/results-demo-1.jpg"
+              >
+                <source src="assets/project-visualization.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+              </video>
+            </div>
+            <div class="card-copy">
+              <h3>Unity digital twin walkthrough</h3>
+              <p>
+                This visualization shows the project prototype in action, including the beam model,
+                applied loading scenario, and the rendered damage-aware response inside the Unity
+                environment.
+              </p>
+            </div>
+          </article>
+
+          <aside class="video-notes reveal delay-1">
+            <div class="callout">
+              <span class="callout-label">What to look for</span>
+              <p>
+                Observe how the structural response changes near the load application region and how
+                the digital twin communicates likely crack-prone areas through visual cues.
+              </p>
+            </div>
+            <div class="callout">
+              <span class="callout-label">Why it matters</span>
+              <p>
+                The visualization makes the research easier to understand by turning model outputs
+                into an interpretable scene instead of leaving them as abstract numerical values.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="results">
+        <div class="section-heading reveal delay-0">
+          <p class="eyebrow">Graphics and Validation</p>
+          <h2>Visual outputs from the prototype and evaluation workflow</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="visual-card reveal delay-0">
+            <img
+              src="assets/load-heatmap.png"
+              alt="Unity view showing load applied at the center of the beam and a resulting heat map"
+            >
+            <div class="card-copy">
+              <h3>Load Application and Heat Map</h3>
+              <p>
+                Load is applied at the center of the beam and the predicted response is rendered as
+                a color-mapped stress field.
+              </p>
+            </div>
+          </article>
+
+          <article class="visual-card reveal delay-1">
+            <img
+              src="assets/damage-index.jpg"
+              alt="Damage-index view showing crack-prone regions highlighted within the beam"
+            >
+            <div class="card-copy">
+              <h3>Crack Detection Using Damage Index</h3>
+              <p>
+                Regions whose damage index crosses the chosen threshold are highlighted as probable
+                crack locations inside the digital twin.
+              </p>
+            </div>
+          </article>
+
+          <article class="visual-card reveal delay-2">
+            <img
+              src="assets/digital-twin-evaluation.png"
+              alt="Abaqus finite element simulation used to validate the digital twin response"
+            >
+            <div class="card-copy">
+              <h3>Digital Twin Evaluation</h3>
+              <p>
+                Abaqus simulation results are used as the comparison baseline when assessing the
+                twin's structural response and visualization behaviour.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="results-strip">
+          <article class="results-note reveal delay-0">
+            <h3>Prototype observation</h3>
+            <p>
+              The highest response concentration appears around the central loading region, matching
+              the intuitive damage-prone zone expected in the beam setup.
+            </p>
+          </article>
+
+          <article class="results-note reveal delay-1">
+            <h3>Validation strategy</h3>
+            <p>
+              Comparing the twin against Abaqus helps ground the visual outputs in an accepted
+              engineering reference instead of treating the interface as a standalone animation.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="impact">
+        <div class="section-heading reveal delay-0">
+          <p class="eyebrow">Impact and Future Direction</p>
+          <h2>Current contribution, limitations, and next steps</h2>
+        </div>
+
+        <div class="impact-grid">
+          <article class="text-card reveal delay-0">
+            <h3>Impact</h3>
+            <ul>
+              <li>Developed a Unity 3D digital twin for crack visualization in concrete beams.</li>
+              <li>Demonstrated the feasibility of AI-assisted structural damage monitoring.</li>
+              <li>Created a foundation for integrating AI models with future monitoring systems.</li>
+            </ul>
+          </article>
+
+          <article class="text-card reveal delay-1">
+            <h3>Current Limitations</h3>
+            <ul>
+              <li>Future crack propagation prediction is not yet integrated into the deployed twin.</li>
+              <li>The trained LSTM model is not fully connected to the Unity environment.</li>
+              <li>Automatic crack width and crack length measurements are still missing.</li>
+            </ul>
+          </article>
+
+          <article class="text-card reveal delay-2">
+            <h3>Future Work</h3>
+            <ul>
+              <li>Integrate the trained LSTM model into the live Unity pipeline.</li>
+              <li>Explore alternative deployment methods beyond current compatibility limits.</li>
+              <li>Improve robustness with larger and more diverse structural datasets.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="timeline reveal delay-3">
+          <div class="timeline-intro">
+            <p class="eyebrow">Project Journey</p>
+            <h3>How the work evolves from current prototype to future system</h3>
+          </div>
+          <div class="timeline-track">
+            <article class="timeline-card">
+              <span class="timeline-marker">Now</span>
+              <h4>Interactive crack visualization</h4>
+              <p>Current implementation supports damage-field rendering and crack-zone inspection.</p>
+            </article>
+            <article class="timeline-card">
+              <span class="timeline-marker">Next</span>
+              <h4>Integrated LSTM prediction</h4>
+              <p>Future crack propagation can be added directly into the live twin environment.</p>
+            </article>
+            <article class="timeline-card">
+              <span class="timeline-marker">Later</span>
+              <h4>Deployment-ready monitoring</h4>
+              <p>Broader datasets and richer measurements can move the system closer to field use.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="team">
+        <div class="section-heading reveal delay-0">
+          <p class="eyebrow">Team and Supervisors</p>
+          <h2>People behind the research</h2>
+        </div>
+
+        <div class="people-grid">
+          <article class="person-card reveal delay-0">
+            <div class="person-top">
+              <span class="person-avatar">KG</span>
+              <span class="person-role">Team Member</span>
+            </div>
+            <h3>Amarakeerthi H.K.K.G.</h3>
+            <p class="person-id">E/20/016</p>
+          </article>
+
+          <article class="person-card reveal delay-1">
+            <div class="person-top">
+              <span class="person-avatar">JM</span>
+              <span class="person-role">Team Member</span>
+            </div>
+            <h3>Madhura T.W.K.J.</h3>
+            <p class="person-id">E/20/231</p>
+          </article>
+
+          <article class="person-card reveal delay-2">
+            <div class="person-top">
+              <span class="person-avatar">NT</span>
+              <span class="person-role">Team Member</span>
+            </div>
+            <h3>Ukwaththa U.A.N.T.</h3>
+            <p class="person-id">E/20/404</p>
+          </article>
+
+          <article class="person-card person-card-supervisor reveal delay-3">
+            <div class="person-top">
+              <span class="person-avatar">SJ</span>
+              <span class="person-role">Supervisor</span>
+            </div>
+            <h3>Dr. J.A.S.C. Jayasinghe</h3>
+            <p>Project guidance and academic supervision</p>
+          </article>
+
+          <article class="person-card person-card-supervisor reveal delay-3">
+            <div class="person-top">
+              <span class="person-avatar">UJ</span>
+              <span class="person-role">Supervisor</span>
+            </div>
+            <h3>Dr. Upul Jayasinghe</h3>
+            <p>Project guidance and academic supervision</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="resources">
+        <div class="section-heading reveal delay-0">
+          <p class="eyebrow">Resources</p>
+        </div>
+
+        <div class="resources-grid">
+          <article class="resource-card resource-card-primary reveal delay-0">
+            <span class="resource-type">Repository</span>
+            <!-- <h3>Project GitHub</h3> -->
+            <p>
+              Source code, project assets, and supporting implementation work related to the digital
+              twin prototype.
+            </p>
+            <a
+              class="github-visual-link"
+              href="https://github.com/cepdnaclk/e20-4yp-AI-Enabled-Digital-Twin-for-Crack-Evolution-in-Concrete-Beams-.git"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Open project GitHub repository"
+            >
+              <img
+                class="github-visual"
+                src="assets/3128308.png"
+                alt="Custom image for the project GitHub repository card"
+              >
+            </a>
+          </article>
+
+          <article class="resource-card resource-card-paper reveal delay-1">
+            <span class="resource-type">Review Paper</span>
+            <!--<h3>Literature Review Reference</h3> -->
+            <p>
+              <em>A Comprehensive Review of AI-Enabled Digital Twins for Crack Evaluation in
+              Concrete Structures</em> informed the broader research framing and future direction of
+              this project page.
+            </p>
+            <!--<p class="resource-note">
+              Add a public PDF link here later if you plan to publish the review paper online.
+            </p> -->
+            <div class="resource-link-stack">
+              <a class="text-link paper-link" href="#resources">
+                Literature review paper link
+              </a>
+             <!-- <p class="resource-note resource-note-soft">
+                Replace this placeholder with your public PDF, Google Drive, or university-hosted
+                paper URL later.
+              </p> -->
+            </div>
+          </article>
+
+          <!--<article class="resource-card resource-card-visual reveal delay-2">
+            <span class="resource-type">Project Visual</span>
+            <h3>Presentation QR Graphic</h3>
+            <p>
+              This extracted graphic is preserved from the presentation deck and can be reused in
+              posters, slides, or a printed project handout if needed.
+            </p>
+            <img
+              class="qr-image"
+              src="assets/project-page-qr.png"
+              alt="QR graphic extracted from the project presentation"
+            >
+          </article> -->
+        </div>
+      </section>
+    </main>
+
+    <!--<footer class="footer">
+      <p>
+        This page was prepared from the final project presentation, the extracted project graphics,
+        and the accompanying literature review title provided with the submission materials.
+      </p>
+    </footer>-->
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
